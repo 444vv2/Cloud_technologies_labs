@@ -6,4 +6,3 @@ build/
 *.tfstate
 *.tfstate.*
 terraform.tfvars
-/docs
